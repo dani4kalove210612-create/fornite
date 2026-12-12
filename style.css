@@ -1,0 +1,227 @@
+/* === БАЗА === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+    --bg-dark: #090613; --bg-card: #141021; --text-main: #fff; --text-muted: #8b8b9e;
+    --cyan: #00e5ff; --purple: #b600ff; --orange: #ff8a00; --pink: #ff00a0; --yellow: #ffcc00; --teal: #00ffd1;
+}
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body {
+    font-family: 'Inter', sans-serif; background: var(--bg-dark); color: var(--text-main);
+    line-height: 1.5; overflow-x: hidden; padding-bottom: 70px; transition: padding-bottom 0.3s;
+}
+
+/* === ШАПКА === */
+.header {
+    position: fixed; top: 0; left: 0; width: 100%; display: flex; justify-content: space-between;
+    align-items: center; padding: 20px 48px; background: rgba(9,6,19,0.85);
+    backdrop-filter: blur(10px); z-index: 1000; border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+.logo { font-family: 'Bebas Neue', sans-serif; font-size: 24px; letter-spacing: 1px; }
+.logo span { color: var(--cyan); text-shadow: 0 0 10px rgba(0,229,255,0.5); }
+.nav { display: flex; gap: 20px; }
+.nav-link {
+    color: var(--text-muted); text-decoration: none; font-size: 11px; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase; transition: color 0.3s;
+    position: relative; padding-bottom: 5px;
+}
+.nav-link:hover, .nav-link.active { color: var(--text-main); }
+.nav-link.active::after {
+    content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 2px;
+    background: var(--cyan); box-shadow: 0 0 10px var(--cyan); animation: navGlow 0.3s ease-out;
+}
+@keyframes navGlow { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: scaleX(1); } }
+.header-actions { display: flex; align-items: center; gap: 16px; }
+
+/* === КНОПКИ === */
+.btn {
+    border: none; border-radius: 30px; padding: 12px 28px; font-weight: 700; font-size: 14px;
+    cursor: pointer; font-family: 'Inter', sans-serif; letter-spacing: 1px; transition: transform 0.2s, box-shadow 0.2s;
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none;
+}
+.btn-primary {
+    background: linear-gradient(90deg, var(--cyan), var(--purple)); color: #000;
+    box-shadow: 0 0 20px rgba(0,229,255,0.3);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 30px rgba(0,229,255,0.6); }
+.btn-storm {
+    background: linear-gradient(90deg, #00e5ff, #8a2be2); color: #fff; padding: 16px 36px; font-size: 16px;
+    box-shadow: 0 0 20px rgba(0,229,255,0.3), inset 0 0 10px rgba(255,255,255,0.2);
+}
+.btn-storm:hover { transform: scale(1.05); box-shadow: 0 0 35px rgba(0,229,255,0.5); }
+
+/* === HERO === */
+.hero {
+    position: relative; min-height: 100vh; display: flex; flex-direction: column; justify-content: center;
+    padding: 120px 48px 60px;
+    background: radial-gradient(circle at 70% 30%, rgba(182,0,255,0.2), transparent 50%),
+                radial-gradient(circle at 20% 80%, rgba(0,229,255,0.15), transparent 50%),
+                linear-gradient(180deg, #090613 0%, #1a0b2e 100%);
+}
+.hero::before {
+    content: ''; position: absolute; right: -10%; top: 10%; width: 600px; height: 600px;
+    background: var(--purple); filter: blur(150px); opacity: 0.2; border-radius: 50%; z-index: 0;
+}
+.hero-content { position: relative; z-index: 10; max-width: 800px; }
+.badge {
+    display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(0,229,255,0.3);
+    background: rgba(0,229,255,0.1); color: var(--cyan); padding: 6px 16px; border-radius: 20px;
+    font-size: 11px; font-weight: 700; letter-spacing: 2px; margin-bottom: 24px;
+}
+.badge .dot { width: 6px; height: 6px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 8px var(--cyan); }
+.title-wrapper {
+    display: inline-block; margin-bottom: 20px;
+    filter: drop-shadow(0 0 15px rgba(0,229,255,0.3)) drop-shadow(0 0 30px rgba(182,0,255,0.2));
+    animation: fadePulse 4s infinite alternate ease-in-out;
+}
+.shimmer-title {
+    font-family: 'Bebas Neue', sans-serif; font-size: clamp(80px, 15vw, 160px); line-height: 0.9;
+    text-transform: uppercase; background: linear-gradient(90deg, #00e5ff, #b600ff, #ff00a0, #ffcc00, #00e5ff);
+    background-size: 300% 100%; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; animation: shimmer 4s infinite linear;
+}
+@keyframes shimmer { 0% { background-position: 0% 50%; } 100% { background-position: 100% 50%; } }
+@keyframes fadePulse { 0% { opacity: 1; } 100% { opacity: 0.75; } }
+.subtitle { font-size: clamp(18px, 2vw, 24px); font-weight: 500; color: var(--text-muted); margin-bottom: 40px; }
+.subtitle .highlight { color: var(--yellow); text-shadow: 0 0 10px rgba(255,204,0,0.5); }
+.scroll-down {
+    position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); color: var(--text-muted);
+    font-size: 24px; z-index: 10; animation: bounce 2s infinite; text-decoration: none;
+}
+@keyframes bounce { 0%,20%,50%,80%,100% { transform: translateY(0) translateX(-50%); } 40% { transform: translateY(-15px) translateX(-50%); } 60% { transform: translateY(-7px) translateX(-50%); } }
+
+/* === СЕКЦИИ === */
+.section { padding: 100px 48px; position: relative; z-index: 10; min-height: 50vh; }
+.section-header { margin-bottom: 60px; }
+.section-number { color: var(--cyan); font-size: 12px; font-weight: 800; letter-spacing: 3px; margin-bottom: 10px; text-transform: uppercase; }
+.section-title { font-family: 'Bebas Neue', sans-serif; font-size: clamp(50px, 6vw, 80px); line-height: 1; text-transform: uppercase; margin-bottom: 15px; }
+.section-subtitle { color: var(--text-muted); font-size: 18px; max-width: 500px; }
+
+/* Карточки (Об игре) */
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; }
+.card { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.05); border-radius: 20px; padding: 30px 20px; transition: 0.3s; }
+.card:hover { transform: translateY(-5px); border-color: rgba(255,255,255,0.2); }
+.card-icon { width: 50px; height: 50px; border-radius: 12px; display: flex; justify-content: center; align-items: center; font-size: 20px; margin-bottom: 20px; }
+.icon-blue { background: rgba(0,229,255,0.15); color: var(--cyan); }
+.icon-purple { background: rgba(182,0,255,0.15); color: var(--purple); }
+.icon-orange { background: rgba(255,138,0,0.15); color: var(--orange); }
+.icon-pink { background: rgba(255,0,160,0.15); color: var(--pink); }
+.icon-teal { background: rgba(0,255,209,0.15); color: var(--teal); }
+.icon-cyan { background: rgba(0,229,255,0.15); color: var(--cyan); border: 1px solid var(--cyan); }
+.icon-yellow { background: rgba(255,204,0,0.15); color: var(--yellow); border: 1px solid var(--yellow); }
+.card-label { font-size: 11px; font-weight: 800; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 10px; }
+.card-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.5px; }
+
+/* Таймлайн */
+.gameplay-section { background: linear-gradient(180deg, transparent, rgba(26,11,46,0.5)); }
+.timeline { display: flex; justify-content: space-between; position: relative; padding-top: 40px; flex-wrap: wrap; gap: 30px; }
+.timeline::before { content: ''; position: absolute; top: 65px; left: 0; width: 100%; height: 2px; background: linear-gradient(90deg, var(--cyan), var(--purple), var(--purple), var(--cyan), var(--yellow)); z-index: 0; opacity: 0.5; }
+.timeline-step { flex: 1; min-width: 150px; position: relative; z-index: 1; text-align: center; }
+.step-icon { width: 50px; height: 50px; border-radius: 12px; margin: 0 auto 20px; display: flex; justify-content: center; align-items: center; font-size: 20px; background: var(--bg-dark); }
+.step-label { font-size: 10px; font-weight: 800; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 10px; }
+.step-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; margin-bottom: 10px; }
+.step-desc { font-size: 13px; color: var(--text-muted); line-height: 1.4; }
+.highlight-yellow { color: var(--yellow); text-shadow: 0 0 10px rgba(255,204,0,0.5); }
+
+/* Новости */
+.news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+.news-card { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.05); border-radius: 20px; padding: 30px; display: flex; flex-direction: column; transition: 0.3s; }
+.news-card:hover { transform: translateY(-5px); border-color: var(--purple); box-shadow: 0 10px 30px rgba(182,0,255,0.1); }
+.news-tag { color: var(--cyan); font-size: 10px; font-weight: 800; letter-spacing: 2px; margin-bottom: 10px; }
+.news-date { color: var(--text-muted); font-size: 12px; margin-bottom: 15px; }
+.news-title { font-family: 'Bebas Neue', sans-serif; font-size: 24px; margin-bottom: 10px; line-height: 1.2; }
+.news-desc { color: var(--text-muted); font-size: 14px; margin-bottom: 20px; flex-grow: 1; }
+.news-btn { background: transparent; border: none; color: var(--text-main); font-size: 13px; font-weight: 700; display: flex; align-items: center; gap: 8px; cursor: pointer; transition: color 0.3s; padding: 0; }
+.news-btn:hover { color: var(--cyan); }
+
+/* FAQ */
+.faq-container { max-width: 800px; }
+.faq-item { background: var(--bg-card); border: 1px solid rgba(255,255,255,0.05); border-radius: 12px; margin-bottom: 15px; overflow: hidden; transition: border-color 0.3s; }
+.faq-item.active { border-color: var(--cyan); }
+.faq-question { width: 100%; background: transparent; border: none; padding: 20px; color: var(--text-main); font-family: 'Inter', sans-serif; font-size: 16px; font-weight: 600; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+.faq-question i { color: var(--text-muted); transition: transform 0.3s; }
+.faq-item.active .faq-question i { transform: rotate(180deg); color: var(--cyan); }
+.faq-answer { max-height: 0; overflow: hidden; transition: max-height 0.4s ease-out, padding 0.4s; padding: 0 20px; color: var(--text-muted); font-size: 14px; line-height: 1.6; }
+.faq-item.active .faq-answer { max-height: 200px; padding-bottom: 20px; }
+
+/* Тир-лист */
+.tier-list { display: flex; flex-direction: column; gap: 10px; max-width: 900px; }
+.tier-row { display: flex; align-items: center; background: rgba(255,255,255,0.02); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); }
+.tier-label { width: 80px; display: flex; justify-content: center; align-items: center; font-family: 'Bebas Neue', sans-serif; font-size: 32px; font-weight: 900; color: #000; flex-shrink: 0; padding: 20px 0; }
+.tier-s .tier-label { background: linear-gradient(135deg, #ff7e5f, #feb47b); }
+.tier-a .tier-label { background: linear-gradient(135deg, #b600ff, #00e5ff); }
+.tier-b .tier-label { background: linear-gradient(135deg, #00e5ff, #00ffd1); }
+.tier-items { display: flex; gap: 15px; padding: 15px 20px; flex-wrap: wrap; align-items: center; }
+.tier-item {
+    width: 70px; height: 70px; background: var(--bg-dark); border-radius: 10px;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    padding: 5px; border: 1px solid rgba(255,255,255,0.1); transition: 0.2s; cursor: pointer;
+    position: relative;
+}
+.tier-item:hover { transform: scale(1.1); border-color: var(--cyan); box-shadow: 0 0 15px rgba(0,229,255,0.3); }
+.tier-item img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 5px rgba(255,255,255,0.2)); }
+.tier-item-name { position: absolute; bottom: -18px; left: 50%; transform: translateX(-50%); font-size: 9px; color: var(--text-muted); white-space: nowrap; opacity: 0; transition: opacity 0.2s; }
+.tier-item:hover .tier-item-name { opacity: 1; }
+
+/* Карта */
+.map-container { width: 100%; height: 500px; background: #1a0b2e; border-radius: 20px; position: relative; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); }
+.map-bg { width: 100%; height: 100%; object-fit: cover; opacity: 0.6; }
+.map-point { position: absolute; cursor: pointer; z-index: 10; }
+.point-dot { display: block; width: 16px; height: 16px; background: var(--cyan); border-radius: 50%; box-shadow: 0 0 15px var(--cyan); position: relative; }
+.point-dot::after { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 30px; height: 30px; border: 2px solid var(--cyan); border-radius: 50%; animation: pulse 2s infinite; opacity: 0; }
+@keyframes pulse { 0% { width: 16px; height: 16px; opacity: 0.8; } 100% { width: 50px; height: 50px; opacity: 0; } }
+.point-tooltip { position: absolute; bottom: 150%; left: 50%; transform: translateX(-50%) translateY(10px); background: rgba(9,6,19,0.9); border: 1px solid var(--cyan); padding: 10px 15px; border-radius: 8px; width: max-content; max-width: 220px; font-size: 13px; font-weight: 700; color: #fff; opacity: 0; pointer-events: none; transition: 0.3s; box-shadow: 0 0 20px rgba(0,229,255,0.3); text-align: center; }
+.point-tooltip span { display: block; font-size: 11px; font-weight: 400; color: var(--text-muted); margin-top: 3px; line-height: 1.4; }
+.map-point:hover .point-tooltip { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* Модальное окно */
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); backdrop-filter: blur(5px); z-index: 2000; display: flex; justify-content: center; align-items: center; opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+.modal-overlay.active { opacity: 1; pointer-events: all; }
+.modal-content { background: var(--bg-card); border: 1px solid var(--purple); border-radius: 20px; padding: 40px; max-width: 600px; width: 90%; position: relative; box-shadow: 0 0 50px rgba(182,0,255,0.3); transform: scale(0.9); transition: transform 0.3s; }
+.modal-overlay.active .modal-content { transform: scale(1); }
+.modal-close { position: absolute; top: 15px; right: 15px; background: transparent; border: none; color: var(--text-muted); font-size: 24px; cursor: pointer; transition: color 0.2s; }
+.modal-close:hover { color: #fff; }
+.modal-title { font-family: 'Bebas Neue', sans-serif; font-size: 32px; margin-bottom: 20px; color: var(--cyan); }
+.modal-body { color: var(--text-muted); font-size: 16px; line-height: 1.7; }
+
+/* Подвал */
+.footer { background: #0b0716; padding: 60px 48px 20px; border-top: 1px solid rgba(255,255,255,0.05); position: relative; z-index: 10; }
+.footer-content { max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px; }
+.footer-logo { font-family: 'Bebas Neue', sans-serif; font-size: 28px; }
+.footer-logo span { color: var(--cyan); text-shadow: 0 0 10px rgba(0,229,255,0.5); }
+.footer-text { color: var(--text-muted); font-size: 14px; }
+.footer-socials { display: flex; gap: 20px; }
+.footer-socials a { color: var(--text-muted); font-size: 22px; transition: 0.3s; }
+.footer-socials a:hover { color: var(--cyan); text-shadow: 0 0 15px var(--cyan); }
+.footer-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; color: #555; font-size: 12px; }
+
+/* Виджет бури */
+.storm-widget { position: fixed; bottom: 90px; right: 30px; display: flex; align-items: center; gap: 15px; z-index: 1000; background: rgba(9,6,19,0.6); padding: 10px 15px; border-radius: 40px; backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.05); transition: bottom 0.3s; }
+.storm-text { text-align: right; }
+.storm-label { display: block; color: var(--cyan); font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+.storm-value { display: block; font-family: 'Bebas Neue', sans-serif; font-size: 20px; }
+.storm-circle { width: 50px; height: 50px; border-radius: 50%; background: conic-gradient(var(--purple) calc(var(--percent) * 1%), rgba(255,255,255,0.1) 0); display: flex; justify-content: center; align-items: center; position: relative; box-shadow: 0 0 15px rgba(182,0,255,0.4); transition: background 0.1s, box-shadow 0.3s; }
+.storm-circle::before { content: ''; position: absolute; width: 42px; height: 42px; background: var(--bg-dark); border-radius: 50%; }
+.storm-circle span { position: relative; font-size: 12px; font-weight: 700; }
+
+/* Реклама */
+.ad-banner { position: fixed; bottom: 0; left: 0; width: 100%; height: 70px; background: #140921; border-top: 1px solid rgba(255,255,255,0.08); display: flex; justify-content: space-between; align-items: center; padding: 0 70px 0 40px; z-index: 1001; box-shadow: 0 -5px 20px rgba(0,0,0,0.5); transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1); }
+.ad-banner.hidden { transform: translateY(100%); }
+.ad-content { display: flex; align-items: center; gap: 15px; }
+.ad-icon { color: var(--orange); font-size: 22px; text-shadow: 0 0 10px rgba(255,138,0,0.5); }
+.ad-tag { background: rgba(255,255,255,0.1); color: #ccc; font-size: 10px; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+.ad-text { font-size: 14px; font-weight: 500; }
+.ad-text span { color: var(--yellow); font-weight: 700; }
+.ad-btn { background: linear-gradient(90deg, var(--orange), #ffb700); color: #000; padding: 10px 20px; border-radius: 20px; font-weight: 800; font-size: 12px; text-decoration: none; display: flex; align-items: center; gap: 8px; transition: transform 0.2s; }
+.ad-btn:hover { transform: scale(1.05); }
+.ad-close-btn { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.15); color: rgba(255,255,255,0.6); width: 28px; height: 28px; border-radius: 50%; cursor: pointer; display: flex; justify-content: center; align-items: center; font-size: 12px; transition: 0.25s; }
+.ad-close-btn:hover { background: rgba(255,0,85,0.2); border-color: #ff0055; color: #fff; box-shadow: 0 0 12px rgba(255,0,85,0.5); transform: translateY(-50%) rotate(90deg); }
+
+/* Адаптив */
+@media (max-width: 900px) {
+    .header { padding: 15px 20px; } .nav { display: none; } .hero { padding: 100px 20px 60px; } .section { padding: 60px 20px; }
+    .timeline::before { display: none; } .timeline { flex-direction: column; } .timeline-step { text-align: left; display: flex; flex-wrap: wrap; gap: 15px; } .step-icon { margin: 0; } .timeline-step .step-label, .timeline-step .step-title, .timeline-step .step-desc { width: 100%; }
+    .ad-banner { height: auto; padding: 15px 50px 15px 20px; flex-direction: column; gap: 10px; text-align: center; } .ad-content { flex-direction: column; gap: 5px; } .ad-text { font-size: 12px; } .ad-close-btn { right: 12px; }
+    .storm-widget { bottom: 130px; right: 15px; transform: scale(0.9); transform-origin: bottom right; } body { padding-bottom: 120px; } .footer { padding: 40px 20px 20px; }
+    .map-container { height: 300px; }
+    .tier-item { width: 50px; height: 50px; }
+}

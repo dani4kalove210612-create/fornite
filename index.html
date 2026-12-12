@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle Royale Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="logo">BATTLE ROYALE <span>BLOG</span></div>
+        <nav class="nav">
+            <a href="#home" class="nav-link active">ГЛАВНАЯ</a>
+            <a href="#about" class="nav-link">ОБ ИГРЕ</a>
+            <a href="#gameplay" class="nav-link">ГЕЙМПЛЕЙ</a>
+            <a href="#news" class="nav-link">НОВОСТИ</a>
+            <a href="#faq" class="nav-link">СОВЕТЫ</a>
+            <a href="#tierlist" class="nav-link">МЕТА</a>
+            <a href="#map" class="nav-link">КАРТА</a>
+        </nav>
+        <div class="header-actions">
+            <a href="https://www.fortnite.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">В БОЙ</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge"><span class="dot"></span> ЛОББИ ПЕРЕД МАТЧЕМ ОТКРЫТО</div>
+                <p></p>
+                <div class="title-wrapper"><h1 class="shimmer-title">FORTNITE</h1></div>
+                <p class="subtitle">100 игроков. Один остров. <span class="highlight">Одна победа.</span></p>
+                <a href="https://www.fortnite.com/" target="_blank" class="btn btn-storm"><i class="fa-solid fa-plus"></i> В БОЙ</a>
+            </div>
+            <a href="#about" class="scroll-down"><i class="fa-solid fa-chevron-down"></i></a>
+        </section>
+
+        <!-- Об игре -->
+        <section id="about" class="section">
+            <div class="section-header">
+                <div class="section-number">01 • ЛОББИ</div>
+                <h2 class="section-title">ОБ ИГРЕ</h2>
+                <p class="section-subtitle">Пять фактов, которые нужно знать перед высадкой.</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card"><div class="card-icon icon-blue"><i class="fa-solid fa-bullseye"></i></div><div class="card-label">ЖАНР</div><h3 class="card-title">Королевская битва</h3></div>
+                <div class="card"><div class="card-icon icon-purple"><i class="fa-solid fa-cubes"></i></div><div class="card-label">МЕХАНИКА</div><h3 class="card-title">Строительство</h3></div>
+                <div class="card"><div class="card-icon icon-orange"><i class="fa-solid fa-users"></i></div><div class="card-label">ФОРМАТ</div><h3 class="card-title">Соло, дуо или отряд</h3></div>
+                <div class="card"><div class="card-icon icon-pink"><i class="fa-solid fa-palette"></i></div><div class="card-label">СТИЛЬ</div><h3 class="card-title">Яркий, мультяшный</h3></div>
+                <div class="card"><div class="card-icon icon-teal"><i class="fa-solid fa-gift"></i></div><div class="card-label">ДОСТУП</div><h3 class="card-title">Бесплатно</h3></div>
+            </div>
+        </section>
+
+        <!-- Геймплей -->
+        <section id="gameplay" class="section gameplay-section">
+            <div class="section-header">
+                <div class="section-number">02 • ХОД МАТЧА</div>
+                <h2 class="section-title">ОБЗОР ГЕЙМПЛЕЯ</h2>
+                <p class="section-subtitle">От автобуса до финального круга — пять этапов в каждом матче.</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-step"><div class="step-icon icon-cyan"><i class="fa-solid fa-parachute-box"></i></div><div class="step-label">ШАГ 01</div><h3 class="step-title">ВЫСАДКА</h3><p class="step-desc">Выберите место высадки и прыгайте с парашютом.</p></div>
+                <div class="timeline-step"><div class="step-icon icon-purple"><i class="fa-solid fa-box-open"></i></div><div class="step-label">ШАГ 02</div><h3 class="step-title">ЛУТ</h3><p class="step-desc">Собирайте оружие, щиты и ресурсы.</p></div>
+                <div class="timeline-step"><div class="step-icon icon-cyan"><i class="fa-solid fa-hammer"></i></div><div class="step-label">ШАГ 03</div><h3 class="step-title">СТРОЙКА</h3><p class="step-desc">Стройте стены и рампы для защиты.</p></div>
+                <div class="timeline-step"><div class="step-icon icon-purple"><i class="fa-solid fa-crosshairs"></i></div><div class="step-label">ШАГ 04</div><h3 class="step-title">БОЙ</h3><p class="step-desc">Сражайтесь, пока зона бури сжимается.</p></div>
+                <div class="timeline-step"><div class="step-icon icon-yellow"><i class="fa-solid fa-trophy"></i></div><div class="step-label highlight-yellow">ШАГ 05</div><h3 class="step-title highlight-yellow">ПОБЕДА</h3><p class="step-desc">Останьтесь последним — <span class="highlight-yellow">Победа №1</span>.</p></div>
+            </div>
+        </section>
+
+        <!-- Новости -->
+        <section id="news" class="section news-section">
+            <div class="section-header">
+                <div class="section-number">03 • ПАТЧИ</div>
+                <h2 class="section-title">НОВОСТИ И ОБНОВЛЕНИЯ</h2>
+                <p class="section-subtitle">Что нового появилось на острове на этой неделе.</p>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-tag">ОБНОВЛЕНИЕ</div>
+                    <div class="news-date">12 ДЕКАБРЯ 2024</div>
+                    <h3 class="news-title">Начало нового сезона: Тайны острова</h3>
+                    <p class="news-desc">Новый боевой пропуск, скины и загадочные локации уже доступны.</p>
+                    <button class="news-btn" data-news="season">Читать <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="news-card">
+                    <div class="news-tag" style="color: #ffcc00;">ИВЕНТ</div>
+                    <div class="news-date">10 ДЕКАБРЯ 2024</div>
+                    <h3 class="news-title">Зимний фестиваль: Снегопад</h3>
+                    <p class="news-desc">Праздничные скины, подарки и специальный режим игры.</p>
+                    <button class="news-btn" data-news="event">Читать <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="news-card">
+                    <div class="news-tag" style="color: #ff00a0;">БАЛАНС</div>
+                    <div class="news-date">08 ДЕКАБРЯ 2024</div>
+                    <h3 class="news-title">Изменения в оружии</h3>
+                    <p class="news-desc">Дробовики ослаблены, а снайперские винтовки стали точнее.</p>
+                    <button class="news-btn" data-news="balance">Читать <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section faq-section">
+            <div class="section-header">
+                <div class="section-number">04 • ГАЙД</div>
+                <h2 class="section-title">СОВЕТЫ НОВИЧКАМ</h2>
+                <p class="section-subtitle">Ответы на самые частые вопросы о выживании.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item"><button class="faq-question">Как быстрее всего строить? <i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><p>Используйте режим «Строитель» и запомните горячие клавиши: Q — стена, C — пол, E — рампа.</p></div></div>
+                <div class="faq-item"><button class="faq-question">Где лучше приземляться новичку? <i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><p>Выбирайте места с краю карты или там, где мало игроков. Избегайте крупных городов.</p></div></div>
+                <div class="faq-item"><button class="faq-question">Как получить бесплатные V-Bucks? <i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><p>Выполняйте ежедневные и еженедельные задания в боевом пропуске.</p></div></div>
+                <div class="faq-item"><button class="faq-question">Что делать, если попал в зону бури? <i class="fa-solid fa-chevron-down"></i></button><div class="faq-answer"><p>Бегите в центр круга! Используйте транспорт или прыгайте с обрыва.</p></div></div>
+            </div>
+        </section>
+
+        <!-- Тир-лист -->
+        <section id="tierlist" class="section tierlist-section">
+            <div class="section-header">
+                <div class="section-number">05 • МЕТА</div>
+                <h2 class="section-title">ТИР-ЛИСТ ОРУЖИЯ</h2>
+                <p class="section-subtitle">Топовые пушки Chapter 7 Season 2.</p>
+            </div>
+            <div class="tier-list">
+                <!-- S ТИР -->
+                <div class="tier-row tier-s">
+                    <div class="tier-label">S</div>
+                    <div class="tier-items">
+                        <div class="tier-item">
+                            <img src="https://static.wikia.nocookie.net/fortnite/images/2/2e/Chaos_Reloader_Shotgun_-_Weapon_-_Fortnite.png" alt="Chaos Reloader Shotgun" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-gun\'></i>'">
+                            <span class="tier-item-name">Chaos Reloader</span>
+                        </div>
+                        <div class="tier-item">
+                            <img src="https://static.wikia.nocookie.net/fortnite/images/5/5e/Combat_Assault_Rifle_-_Weapon_-_Fortnite.png" alt="Combat Assault Rifle" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-gun\'></i>'">
+                            <span class="tier-item-name">Combat AR</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- A ТИР -->
+                <div class="tier-row tier-a">
+                    <div class="tier-label">A</div>
+                    <div class="tier-items">
+                        <div class="tier-item">
+                            <img src="https://static.wikia.nocookie.net/fortnite/images/9/9a/Thunder_Burst_SMG_-_Weapon_-_Fortnite.png" alt="Thunder Burst SMG" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-bolt\'></i>'">
+                            <span class="tier-item-name">Thunder Burst</span>
+                        </div>
+                        <div class="tier-item">
+                            <img src="https://static.wikia.nocookie.net/fortnite/images/4/4e/Iron_Pump_Shotgun_-_Weapon_-_Fortnite.png" alt="Iron Pump Shotgun" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-gun\'></i>'">
+                            <span class="tier-item-name">Iron Pump</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- B ТИР -->
+                <div class="tier-row tier-b">
+                    <div class="tier-label">B</div>
+                    <div class="tier-items">
+                        <div class="tier-item">
+                            <img src="https://static.wikia.nocookie.net/fortnite/images/6/6a/Vector_7_DMR_-_Weapon_-_Fortnite.png" alt="Vector 7 DMR" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fa-solid fa-crosshairs\'></i>'">
+                            <span class="tier-item-name">Vector 7 DMR</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== КАРТА (Fortnite Infinite) ==================== -->
+        <section id="map" class="section map-section">
+            <div class="section-header">
+                <div class="section-number">06 • ЛОКАЦИИ</div>
+                <h2 class="section-title">ИНТЕРАКТИВНАЯ КАРТА</h2>
+                <p class="section-subtitle">Наведите на точки, чтобы узнать лучшие места для посадки в Barrier Bay.</p>
+            </div>
+            <div class="map-container">
+                <img class="map-bg" src="https://news.pressf.com/objects/images/fee3b90b-b915-4f0d-94c8-d35e29a2eba6.webp" alt="Карта Barrier Bay" onerror="this.style.display='none'; this.parentElement.style.background='#1a0b2e';">
+                
+                <!-- Weeping Waters (Северо-Восток, много сундуков) -->
+                <div class="map-point" style="top: 18%; left: 82%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Weeping Waters<br><span>Голубой лес на северо-востоке. Огромное количество сундуков — отличное место для быстрого лута.</span></div>
+                </div>
+                <!-- Signal Summit (Север, спокойный старт) -->
+                <div class="map-point" style="top: 12%; left: 38%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Signal Summit<br><span>Снежные горы на севере. Тихое место, чтобы избежать ранних стычек и спокойно собрать лут.</span></div>
+                </div>
+                <!-- Peely's Point (Восток, босс) -->
+                <div class="map-point" style="top: 42%; left: 72%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Peely's Point<br><span>Здесь бродит босс Wall Warden Peely. С него можно получить мощную DMR и Slurp Juice.</span></div>
+                </div>
+                <!-- Hungry Heights (Центр, высокий риск / много лута) -->
+                <div class="map-point" style="top: 50%; left: 50%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Hungry Heights<br><span>Центр карты. Самый крупный город. Много лута, но и очень людно. Аналог Тилтед Тауэрс.</span></div>
+                </div>
+                <!-- Pitcher's Pit (Юго-Восток, босс / хранилище) -->
+                <div class="map-point" style="top: 78%; left: 75%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Pitcher's Pit<br><span>Оранжевый лес на юго-востоке. Здесь можно найти NPC и получить доступ к хранилищу Infinite Vault.</span></div>
+                </div>
+                <!-- Bluebell Bluffs (Юго-Запад, спокойный старт) -->
+                <div class="map-point" style="top: 82%; left: 40%;">
+                    <span class="point-dot"></span>
+                    <div class="point-tooltip">Bluebell Bluffs<br><span>Южная часть карты. Большая территория, где можно легко избежать ранних боёв и экипироваться.</span></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно для новостей -->
+    <div class="modal-overlay" id="newsModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+            <h2 class="modal-title" id="modalTitle">Заголовок</h2>
+            <div class="modal-body" id="modalBody">Текст новости</div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">BATTLE ROYALE <span>BLOG</span></div>
+            <p class="footer-text">Твой проводник в мир Королевской битвы.</p>
+            <div class="footer-socials">
+                <a href="https://discord.com/" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                <a href="https://www.youtube.com/@Daniil-l2k" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://t.me/dani4ka_love" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2024 Battle Royale Blog.</p></div>
+    </footer>
+
+    <!-- Виджет бури -->
+    <div class="storm-widget" id="stormWidget">
+        <div class="storm-text"><span class="storm-label">ЗОНА БУРИ</span><span class="storm-value" id="stormZoneNum">1</span></div>
+        <div class="storm-circle" id="stormCircle" style="--percent: 0;"><span id="stormPercentText">0%</span></div>
+    </div>
+
+    <!-- Реклама -->
+    <div class="ad-banner" id="adBanner">
+        <div class="ad-content"><div class="ad-icon"><i class="fa-solid fa-bolt"></i></div><span class="ad-tag">AD</span><span class="ad-text">Прокачайте лобби с <span>V-Bucks</span> и <span>скинами</span></span></div>
+        <a href="https://funpay.com/lots/928/" target="_blank" class="ad-btn">КУПИТЬ V-BUCKS <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        <button class="ad-close-btn" id="adCloseBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // --- Реклама ---
+            const adBanner = document.getElementById("adBanner");
+            document.getElementById("adCloseBtn").addEventListener("click", () => {
+                adBanner.classList.add("hidden");
+                document.body.style.paddingBottom = "0";
+                document.getElementById("stormWidget").style.bottom = "30px";
+            });
+
+            // --- Зона бури ---
+            const stormCircle = document.getElementById("stormCircle");
+            const stormPercentText = document.getElementById("stormPercentText");
+            const stormZoneNum = document.getElementById("stormZoneNum");
+            function updateStorm() {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                let p = docHeight > 0 ? scrollTop / docHeight : 0;
+                p = Math.max(0, Math.min(1, p));
+                const percentValue = Math.round(p * 100);
+                stormPercentText.textContent = percentValue + "%";
+                stormCircle.style.setProperty('--percent', percentValue);
+                let zone = Math.floor(percentValue / 10) + 1;
+                stormZoneNum.textContent = zone > 10 ? 10 : zone;
+                stormCircle.style.background = percentValue > 70 
+                    ? `conic-gradient(#ff00a0 calc(${percentValue} * 1%), rgba(255,255,255,0.1) 0)` 
+                    : `conic-gradient(var(--purple) calc(${percentValue} * 1%), rgba(255,255,255,0.1) 0)`;
+            }
+
+            // --- Меню ---
+            const sections = document.querySelectorAll("section");
+            const navLinks = document.querySelectorAll(".nav-link");
+            function updateNav() {
+                let current = "";
+                const pos = window.scrollY + 200;
+                sections.forEach(s => {
+                    if (pos >= s.offsetTop && pos < s.offsetTop + s.offsetHeight) current = s.id;
+                });
+                if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 50) current = "map";
+                else if (window.scrollY < 100) current = "home";
+                navLinks.forEach(l => {
+                    l.classList.remove("active");
+                    if (l.getAttribute("href") === `#${current}`) l.classList.add("active");
+                });
+            }
+
+            // --- FAQ ---
+            document.querySelectorAll(".faq-question").forEach(q => {
+                q.addEventListener("click", () => q.parentElement.classList.toggle("active"));
+            });
+
+            // --- Модальное окно новостей ---
+            const modal = document.getElementById("newsModal");
+            const modalTitle = document.getElementById("modalTitle");
+            const modalBody = document.getElementById("modalBody");
+            const modalClose = document.getElementById("modalCloseBtn");
+
+            const newsData = {
+                season: {
+                    title: "Начало нового сезона: Тайны острова",
+                    body: "Новый сезон принёс на остров загадочные аномалии и секретные локации. В боевом пропуске — более 100 наград, включая новые скины, эмоции и кирки. Исследуйте карту, чтобы найти скрытые сокровища и разгадать тайны острова. Сезон продлится до конца февраля, успейте выполнить все задания!"
+                },
+                event: {
+                    title: "Зимний фестиваль: Снегопад",
+                    body: "Праздничное настроение приходит в Fortnite! На острове появились заснеженные локации, а в магазине — тематические скины. Примите участие в специальном режиме «Снежная битва», где каждая победа приносит дополнительные подарки. Не пропустите ограниченные по времени ивенты!"
+                },
+                balance: {
+                    title: "Изменения в оружии",
+                    body: "Разработчики внесли правки в баланс: дробовики семейства Pump немного ослаблены, а снайперские винтовки получили увеличенную точность при стрельбе от бедра. Также уменьшен урон от взрывчатки по постройкам. Следите за обновлениями, чтобы всегда быть в курсе мета-игры."
+                }
+            };
+
+            document.querySelectorAll(".news-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const key = btn.dataset.news;
+                    const data = newsData[key];
+                    if (data) {
+                        modalTitle.textContent = data.title;
+                        modalBody.textContent = data.body;
+                        modal.classList.add("active");
+                    }
+                });
+            });
+
+            modalClose.addEventListener("click", () => modal.classList.remove("active"));
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) modal.classList.remove("active");
+            });
+
+            // --- Скролл ---
+            window.addEventListener("scroll", () => {
+                updateStorm();
+                updateNav();
+            });
+
+            // --- Инициализация ---
+            updateStorm();
+            updateNav();
+        });
+    </script>
+</body>
+</html>
